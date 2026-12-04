@@ -1,0 +1,4 @@
+# MAA Helper bundle: the plugin is inserted after the host base bundle.
+- insert:
+    - id: maa-helper
+      name: dsh-maa-helper

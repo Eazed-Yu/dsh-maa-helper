@@ -1,0 +1,60 @@
+name: Bug report
+description: Report a reproducible MAA Helper problem without sharing secrets.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste GitHub, DeepSeek, MAA, emulator, or game credentials.
+        Redact account names, authorization codes, cookies, and personal paths.
+  - type: input
+    id: version
+    attributes:
+      label: MAA Helper version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: dsh
+    attributes:
+      label: DSH and MAA versions
+      placeholder: DSH 0.2.2-rc.5; MAA 6.23.3
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Install or detection
+        - MAA configuration
+        - MuMu or ADB
+        - Game installation
+        - Screenshot or logs
+        - Packaging or documentation
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Use synthetic or redacted values.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and redacted diagnostics
+    validations:
+      required: true

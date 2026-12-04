@@ -1,0 +1,17 @@
+node_modules/
+*.log
+*.tgz
+coverage/
+.tmp/
+.tmp-*
+test-output-*
+.env
+.env.*
+*.apk
+*.exe
+*.dll
+*.zip
+*.7z
+screenshots/
+Thumbs.db
+.DS_Store
