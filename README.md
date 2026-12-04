@@ -57,7 +57,7 @@ npm test
 The package is a DSH bundle. Install into a profile with:
 
 ```powershell
-dsh plugin --profile <profile> add ./maa-helper
+dsh plugin --profile <profile> add .
 ```
 
 ## Development safety
