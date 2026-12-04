@@ -7,6 +7,12 @@ and the project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- Chinese README as the primary project entry point.
+- Chinese tutorial, implementation guide, and testing guide.
+- Documentation index and English README language switch.
+
 ### Planned
 
 - Additional emulator adapters
